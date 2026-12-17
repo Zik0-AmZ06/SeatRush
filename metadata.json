@@ -1,0 +1,8 @@
+{
+  "name": "SeatRush",
+  "description": "Live event ticketing platform with atomic PostgreSQL seat locks, real-time WebSocket seat maps, booking state machine, swappable pricing strategies, transactional outbox, and organizer sales dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
